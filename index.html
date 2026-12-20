@@ -17,7 +17,7 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
     rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 
 <body class="selection:bg-violet-500 selection:text-white">
@@ -45,7 +45,7 @@
         <i class="fa-solid fa-bars"></i>
       </button>
     </nav>
-    <div id="mobileLinks" class="mobile-links container-width flex-col gap-4 pb-5">
+    <div id="mobileLinks" class="hidden md:hidden container-width flex-col gap-4 pb-5">
       <a class="nav-link" href="#about">About</a>
       <a class="nav-link" href="#education">Education</a>
       <a class="nav-link" href="#skills">Skills</a>
@@ -467,7 +467,7 @@
                   <p class="mt-1 text-xs text-slate-400">Real-time stats & streak</p>
                 </div>
               </div>
-              <a href="https://leetcode.com/u/vaibhav_2429/" target="_blank"
+              <a href="https://leetcode.com/u/vaibhav_2429/" target="_blank" rel="noopener noreferrer"
                 class="btn btn-secondary !px-3 !py-1.5 text-xs"><i
                   class="fa-solid fa-arrow-up-right-from-square"></i></a>
             </div>
@@ -489,7 +489,7 @@
                   <p class="mt-1 text-xs text-slate-400">Verified Certifications</p>
                 </div>
               </div>
-              <a href="https://www.hackerrank.com/profile/vaibhavwaghole21" target="_blank"
+              <a href="https://www.hackerrank.com/profile/vaibhavwaghole21" target="_blank" rel="noopener noreferrer"
                 class="btn btn-secondary !px-3 !py-1.5 text-xs"><i
                   class="fa-solid fa-arrow-up-right-from-square"></i></a>
             </div>
@@ -498,13 +498,12 @@
               <i class="fa-solid fa-award text-4xl text-emerald-400 mb-3 animate-pulse"></i>
               <h4 class="font-bold text-slate-200">Vaibhav Waghole</h4>
               <p class="text-xs text-slate-400 mt-1 mb-4">Python & SQL Certified</p>
-              <a href="https://www.hackerrank.com/profile/vaibhavwaghole21" target="_blank"
+              <a href="https://www.hackerrank.com/profile/vaibhavwaghole21" target="_blank" rel="noopener noreferrer"
                 class="btn btn-secondary !px-4 !py-2 text-xs text-emerald-300 hover:text-emerald-200 !border-emerald-500/30">View
                 Badges →</a>
             </div>
           </div>
         </div>
-
       </div>
     </section>
 
@@ -571,7 +570,8 @@
     const mobileLinks = document.getElementById("mobileLinks");
 
     menuButton.addEventListener("click", () => {
-      const isOpen = mobileLinks.classList.toggle("open");
+      const isOpen = mobileLinks.classList.toggle("flex");
+      mobileLinks.classList.toggle("hidden", !isOpen);
       menuButton.setAttribute("aria-expanded", String(isOpen));
       menuButton.innerHTML = isOpen
         ? '<i class="fa-solid fa-xmark"></i>'
@@ -580,7 +580,8 @@
 
     mobileLinks.querySelectorAll("a").forEach(link => {
       link.addEventListener("click", () => {
-        mobileLinks.classList.remove("open");
+        mobileLinks.classList.remove("flex");
+        mobileLinks.classList.add("hidden");
         menuButton.setAttribute("aria-expanded", "false");
         menuButton.innerHTML = '<i class="fa-solid fa-bars"></i>';
       });
