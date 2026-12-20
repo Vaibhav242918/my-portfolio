@@ -301,7 +301,7 @@ header::after {
 .input-field:focus { border-color: rgba(53,242,255,.7); box-shadow: 0 0 0 3px rgba(53,242,255,.075); }
 .input-field::placeholder { color: #64748b; }
 
-.mobile-menu { display: none; }
+.mobile-menu, .mobile-links { display: none; }
 .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
 .reveal.visible { opacity: 1; transform: translateY(0); }
 
