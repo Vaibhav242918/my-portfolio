@@ -17,7 +17,7 @@
         href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
 
-    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="style.css?v=4">
 </head>
 
 <body>
@@ -55,6 +55,7 @@
             <a class="nav-link" href="#skills">Skills</a>
             <a class="nav-link" href="#projects">Projects</a>
             <a class="nav-link" href="#journey">Journey</a>
+            <a class="nav-link" href="#certifications">Certifications</a>
             <a class="nav-link" href="#contact">Contact</a>
         </div>
     </header>
@@ -410,80 +411,112 @@
             </div>
         </section>
 
-        <!-- Experience and certificates -->
+        <!-- Experience & Animated Timeline (Standalone Block) -->
         <section id="journey" class="section section-alt">
             <div class="container-width">
                 <div class="section-heading reveal">
-                    <span class="eyebrow">06 / Journey</span>
+                    <span class="eyebrow">06 / Experience &amp; Milestones</span>
                     <h2>Learning by <span class="accent-text">building</span></h2>
-                    <p>Education, internship experience, projects, and continued technical learning.</p>
+                    <p>My internship experience and key technical milestones across AI and data science.</p>
                 </div>
 
-                <div class="grid gap-6 md:grid-cols-2">
-                    <div class="panel p-7 reveal">
-                        <h3 class="mb-7 text-xl font-bold text-[#f5f2eb]">
-                            <i class="fa-solid fa-route mr-3 text-[#e5aa36]"></i>Experience &amp; milestones
-                        </h3>
-                        <div class="timeline-line">
-                            <div class="timeline-item">
-                                <p class="mono mb-1.5 text-xs text-[#e5aa36]">SEP 2026 — NOV 2026</p>
-                                <h4 class="font-bold text-[#f5f2eb]">Machine Learning Engineer Intern</h4>
-                                <p class="mt-1 text-sm text-[#a8a49b]">yuvaIntern · Remote internship</p>
-                                <p class="mt-2 text-sm leading-6 text-[#c9c4ba]">Working through practical machine
-                                    learning and data science tasks.</p>
+                <div class="timeline" id="journeyTimeline">
+                    <div class="timeline-track" aria-hidden="true">
+                        <div class="timeline-progress" id="timelineProgress"></div>
+                    </div>
+
+                    <!-- Milestone 1 -->
+                    <div class="timeline-entry timeline-left">
+                        <span class="timeline-dot" aria-hidden="true"></span>
+                        <div class="panel panel-lift timeline-card">
+                            <div class="mb-2 flex flex-wrap items-center justify-between gap-2">
+                                <p class="mono text-xs text-[#e5aa36]">SEP 2026 — NOV 2026</p>
+                                <span class="tag">Internship</span>
                             </div>
-                            <div class="timeline-item">
-                                <p class="mono mb-1.5 text-xs text-[#e5aa36]">2026</p>
-                                <h4 class="font-bold text-[#f5f2eb]">Neptune AI</h4>
-                                <p class="mt-1 text-sm text-[#a8a49b]">Desktop AI assistant and data science workflows.
-                                </p>
-                            </div>
-                            <div class="timeline-item !pb-0">
-                                <p class="mono mb-1.5 text-xs text-[#e5aa36]">2025 — 2026</p>
-                                <h4 class="font-bold text-[#f5f2eb]">FinAgent Enterprise</h4>
-                                <p class="mt-1 text-sm text-[#a8a49b]">Financial telemetry and predictive analytics
-                                    platform.</p>
-                            </div>
+                            <h3 class="text-lg font-bold text-[#f5f2eb]">Machine Learning Engineer Intern</h3>
+                            <p class="mt-1 text-sm text-[#a8a49b]">yuvaIntern · Remote internship</p>
+                            <p class="mt-3 text-sm leading-6 text-[#c9c4ba]">
+                                Working through practical machine learning and data science tasks.
+                            </p>
                         </div>
                     </div>
 
-                    <div class="panel p-7 reveal">
-                        <h3 class="mb-7 text-xl font-bold text-[#f5f2eb]">
-                            <i class="fa-solid fa-award mr-3 text-[#e5aa36]"></i>Certifications &amp; learning
-                        </h3>
-                        <div class="space-y-4">
-                            <div class="flex gap-4 rounded-xl border border-[#2e2d29] bg-[#141411] p-4">
-                                <div class="icon-box"><i class="fa-brands fa-python"></i></div>
-                                <div>
-                                    <h4 class="font-bold text-[#f5f2eb]">Python Professional Certificate</h4>
-                                    <p class="mt-1 text-sm text-[#a8a49b]">Anaconda · Completed</p>
-                                </div>
+                    <!-- Milestone 2 -->
+                    <div class="timeline-entry timeline-right">
+                        <span class="timeline-dot" aria-hidden="true"></span>
+                        <div class="panel panel-lift timeline-card">
+                            <div class="mb-2 flex flex-wrap items-center justify-between gap-2">
+                                <p class="mono text-xs text-[#e5aa36]">2026</p>
+                                <span class="tag">Project</span>
                             </div>
-                            <div class="flex gap-4 rounded-xl border border-[#2e2d29] bg-[#141411] p-4">
-                                <div class="icon-box"><i class="fa-solid fa-database"></i></div>
-                                <div>
-                                    <h4 class="font-bold text-[#f5f2eb]">SQL Certificate</h4>
-                                    <p class="mt-1 text-sm text-[#a8a49b]">LinkedIn Learning · Completed</p>
-                                </div>
+                            <h3 class="text-lg font-bold text-[#f5f2eb]">Neptune AI</h3>
+                            <p class="mt-1 text-sm text-[#a8a49b]">Desktop AI assistant and data science workflows.</p>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 3 -->
+                    <div class="timeline-entry timeline-left">
+                        <span class="timeline-dot" aria-hidden="true"></span>
+                        <div class="panel panel-lift timeline-card">
+                            <div class="mb-2 flex flex-wrap items-center justify-between gap-2">
+                                <p class="mono text-xs text-[#e5aa36]">2025 — 2026</p>
+                                <span class="tag">Project</span>
                             </div>
-                            <div class="flex gap-4 rounded-xl border border-[#2e2d29] bg-[#141411] p-4">
-                                <div class="icon-box"><i class="fa-solid fa-graduation-cap"></i></div>
-                                <div>
-                                    <h4 class="font-bold text-[#f5f2eb]">Prime 2.0 AI/ML Batch</h4>
-                                    <p class="mt-1 text-sm text-[#a8a49b]">Apna College · In progress</p>
-                                </div>
-                            </div>
+                            <h3 class="text-lg font-bold text-[#f5f2eb]">FinAgent Enterprise</h3>
+                            <p class="mt-1 text-sm text-[#a8a49b]">Financial telemetry and predictive analytics
+                                platform.</p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Profiles -->
-        <section id="profiles" class="section">
+        <!-- Certifications & Learning (Separate Standalone Block) -->
+        <section id="certifications" class="section">
             <div class="container-width">
                 <div class="section-heading reveal">
-                    <span class="eyebrow">07 / Online Profiles</span>
+                    <span class="eyebrow">07 / Certifications</span>
+                    <h2>Certifications &amp; <span class="accent-text">learning</span></h2>
+                    <p>Verified credentials and structured coursework supporting my data science and AI/ML foundation.
+                    </p>
+                </div>
+
+                <div class="grid gap-5 md:grid-cols-3">
+                    <div class="panel panel-lift cert-card reveal" style="transition-delay: 0ms;">
+                        <div class="mb-5 flex items-center justify-between">
+                            <div class="icon-box"><i class="fa-brands fa-python text-lg"></i></div>
+                            <span class="tag cert-status-done">Completed</span>
+                        </div>
+                        <h3 class="text-base font-bold text-[#f5f2eb]">Python Professional Certificate</h3>
+                        <p class="mt-2 text-sm text-[#a8a49b]">Anaconda</p>
+                    </div>
+
+                    <div class="panel panel-lift cert-card reveal" style="transition-delay: 100ms;">
+                        <div class="mb-5 flex items-center justify-between">
+                            <div class="icon-box"><i class="fa-solid fa-database text-lg"></i></div>
+                            <span class="tag cert-status-done">Completed</span>
+                        </div>
+                        <h3 class="text-base font-bold text-[#f5f2eb]">SQL Certificate</h3>
+                        <p class="mt-2 text-sm text-[#a8a49b]">LinkedIn Learning</p>
+                    </div>
+
+                    <div class="panel panel-lift cert-card reveal" style="transition-delay: 200ms;">
+                        <div class="mb-5 flex items-center justify-between">
+                            <div class="icon-box"><i class="fa-solid fa-graduation-cap text-lg"></i></div>
+                            <span class="tag cert-status-progress">In Progress</span>
+                        </div>
+                        <h3 class="text-base font-bold text-[#f5f2eb]">Prime 2.0 AI/ML Batch</h3>
+                        <p class="mt-2 text-sm text-[#a8a49b]">Apna College</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Profiles -->
+        <section id="profiles" class="section section-alt">
+            <div class="container-width">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">08 / Online Profiles</span>
                     <h2>Find me <span class="accent-text">online</span></h2>
                     <p>Explore my repositories, coding practice, and professional profile.</p>
                 </div>
@@ -567,10 +600,10 @@
         </section>
 
         <!-- Contact -->
-        <section id="contact" class="section section-alt !border-b-0">
+        <section id="contact" class="section section-divider-top">
             <div class="container-width">
                 <div class="section-heading reveal">
-                    <span class="eyebrow">08 / Contact</span>
+                    <span class="eyebrow">09 / Contact</span>
                     <h2>Have an idea? Let's <span class="accent-text">connect</span></h2>
                     <p>I'm open to discussing entry-level opportunities, collaborations, and interesting AI or data
                         projects.</p>
@@ -694,6 +727,46 @@
         } else {
             revealItems.forEach(item => item.classList.add("visible"));
         }
+
+        // Animated timeline progress line & node activation on scroll
+        const timeline = document.getElementById("journeyTimeline");
+        const timelineProgress = document.getElementById("timelineProgress");
+        const timelineEntries = Array.from(document.querySelectorAll(".timeline-entry"));
+        let timelineTicking = false;
+
+        function updateTimeline() {
+            if (!timeline || !timelineProgress) return;
+
+            const rect = timeline.getBoundingClientRect();
+            const triggerLine = window.innerHeight * 0.72;
+            const scrolled = triggerLine - rect.top;
+            const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24;
+            const ratio = atBottom
+                ? 1
+                : Math.max(0, Math.min(1, scrolled / Math.max(rect.height, 1)));
+
+            timelineProgress.style.transform = "scaleY(" + ratio.toFixed(4) + ")";
+
+            timelineEntries.forEach(entry => {
+                const entryRect = entry.getBoundingClientRect();
+                if (entryRect.top < window.innerHeight * 0.82 || atBottom) {
+                    entry.classList.add("active");
+                }
+            });
+
+            timelineTicking = false;
+        }
+
+        function requestTimelineUpdate() {
+            if (!timelineTicking) {
+                timelineTicking = true;
+                window.requestAnimationFrame(updateTimeline);
+            }
+        }
+
+        window.addEventListener("scroll", requestTimelineUpdate, { passive: true });
+        window.addEventListener("resize", requestTimelineUpdate, { passive: true });
+        updateTimeline();
 
         // Contact form: create an email draft, no backend required
         document.getElementById("contactForm").addEventListener("submit", event => {
